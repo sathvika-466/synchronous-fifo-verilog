@@ -1,0 +1,9 @@
+# Simulation outputs
+sim/*.vcd
+sim/fifo_tb
+*.out
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
